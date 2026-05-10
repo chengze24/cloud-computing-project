@@ -1,0 +1,12 @@
+framework: TensorFlow
+batch_size: 64
+run_id: 1
+epochs: 100
+total_params: 5361610
+trainable_params: 5361162
+total_train_time_s: 697.64
+test_accuracy: 0.8142
+inference_time_s: 0.59
+inference_throughput: 17036
+peak_gpu_mem_mb: 918
+total_energy_wh: 10.4068

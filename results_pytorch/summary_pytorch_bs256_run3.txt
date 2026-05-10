@@ -1,0 +1,12 @@
+framework: PyTorch
+batch_size: 256
+run_id: 3
+epochs: 100
+total_params: 5361162
+trainable_params: 5361162
+total_train_time_s: 543.26
+test_accuracy: 0.8281
+inference_time_s: 0.65
+inference_throughput: 15403
+peak_gpu_mem_mb: 252
+total_energy_wh: 6.7955
